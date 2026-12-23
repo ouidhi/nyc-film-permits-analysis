@@ -109,5 +109,5 @@ During the data cleaning process, some columns had multiple values seperated by 
 
 ## Contact ⋆˙⟡
 
-🔗 [LinkedIn](https://www.linkedin.com/in/vidhi-parmar1/) | [Email](vidhi30th@gmail.com) | [Website](https://vidhi-parmar.vercel.app)
+🔗 [LinkedIn](https://www.linkedin.com/in/vidhi-parmar1/) | [Email](mailto:vidhi30th@gmail.com) | [Website](https://vidhi-parmar.vercel.app)
 
